@@ -1,0 +1,16 @@
+name = "sveltekit-todo"
+compatibility_date = "2026-03-31"
+
+main = ".svelte-kit/cloudflare/_worker.js"
+
+[assets]
+directory = ".svelte-kit/cloudflare"
+binding = "ASSETS"
+
+[vars]
+PUBLIC_SUPABASE_URL = "https://YOUR_PROJECT_ID.supabase.co"
+PUBLIC_SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_KEY"
+
+# Set this as a secret (do NOT commit real value):
+# wrangler secret put SUPABASE_SERVICE_ROLE_KEY
+
